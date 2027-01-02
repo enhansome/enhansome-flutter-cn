@@ -116,7 +116,7 @@
 
 ### 教程
 
-* [初学者指南](https://github.com/antz22/ultimate-guide-to-flutter) ⭐ 484 | 🐛 0 | 🌐 Dart | 📅 2023-02-14 - Anthony 编写的免费图文教程，涵盖 Dart、Flutter 和 Firebase。部分示例使用旧版依赖。
+* [初学者指南](https://github.com/antz22/ultimate-guide-to-flutter) ⭐ 485 | 🐛 0 | 🌐 Dart | 📅 2023-02-14 - Anthony 编写的免费图文教程，涵盖 Dart、Flutter 和 Firebase。部分示例使用旧版依赖。
 
 * [给Android开发者的Flutter入门指南](https://www.imooc.com/article/315337) - 一份面向Android开发者的Flutter入门指南。
 
@@ -177,7 +177,7 @@
   </tr>
 </table>
 
-* [Flutter 官方示例](https://github.com/flutter/samples) ⭐ 19,308 | 🐛 14 | 🌐 Dart | 📅 2026-12-07 - 从独立示例了解布局、数据、平台交互与原生项目集成。
+* [Flutter 官方示例](https://github.com/flutter/samples) ⭐ 19,306 | 🐛 15 | 🌐 Dart | 📅 2026-12-07 - 从独立示例了解布局、数据、平台交互与原生项目集成。
 * [Flutter示例](https://github.com/nisrulz/flutter-examples) ⭐ 7,149 | 🐛 16 | 🌐 Dart | 📅 2026-08-17 - Nishant Srivastava 编写的简单基础的独立应用程序示例。
 * [Flutter目录](https://github.com/X-Wei/flutter_catalog) ⭐ 2,286 | 🐛 20 | 🌐 Dart | 📅 2026-05-24 - X-Wei 展示 Flutter 组件，同时显示源代码。
 
@@ -185,7 +185,7 @@
 
 * [StaggeredGridView](https://github.com/letsar/flutter_staggered_grid_view) ⭐ 3,209 | 🐛 17 | 🌐 Dart | 📅 2026-12-25 - 可变大小瓦片的网格视图，由 Romain Rastel 创建。
 * [Flutter Neumorphic](https://github.com/Idean/Flutter-Neumorphic) ⭐ 2,190 | 🐛 81 | 🌐 Dart | 📅 2024-05-18 - 用于 Flutter 的现成 Neumorphic 套件，支持🕶️暗黑模式。
-* [Liquid Pull To Refresh](https://github.com/aagarwal1012/Liquid-Pull-To-Refresh) ⭐ 1,293 | 🐛 14 | 🌐 Dart | 📅 2023-07-26 - 美观和可定制的刷新指示器，由 Ayush Agarwal 创建。
+* [Liquid Pull To Refresh](https://github.com/aagarwal1012/Liquid-Pull-To-Refresh) ⭐ 1,293 | 🐛 15 | 🌐 Dart | 📅 2023-07-26 - 美观和可定制的刷新指示器，由 Ayush Agarwal 创建。
 * [Before After](https://github.com/xsahil03x/before_after) ⭐ 1,033 | 🐛 2 | 🌐 Dart | 📅 2024-11-16 - 美观的滑块，方便展示两张图片之间的差异，由 Sahil Kumar 创建。
 * [Tinder Cards](https://github.com/Ivaskuu/tinder_cards) ⭐ 985 | 🐛 8 | 🌐 Dart | 📅 2020-02-05 - 类似 Tinder 的卡片滑动效果，由 Ivascu Adrian 创建。
 * [Typeahead](https://github.com/AbdulRahmanAlHamali/flutter_typeahead) ⭐ 854 | 🐛 4 | 🌐 Dart | 📅 2026-11-22 - 用户输入时显示覆盖建议的小部件，由 Abdul Rahman Al Hamali 创建。
@@ -194,7 +194,7 @@
 * [Timeline Tile](https://github.com/JHBitencourt/timeline_tile) ⭐ 786 | 🐛 25 | 🌐 Dart | 📅 2024-08-02 - 用于构建美观和可自定义时间轴的瓷砖小部件，由 Julio Bitencourt 提供。
 * [Beautiful\_Popup](https://github.com/jaweii/Flutter_beautiful_popup) ⭐ 755 | 🐛 6 | 🌐 JavaScript | 📅 2022-10-13 - 美化应用弹出窗口，由 jaweii 创建。
 * [Dough](https://github.com/josiahsrc/dough) ⭐ 745 | 🐛 7 | 🌐 Dart | 📅 2026-01-22 - 创建可压缩用户界面的小部件，由 Josiah Saunders 创建。
-* [PlutoGrid](https://github.com/bosskmk/pluto_grid) ⭐ 738 | 🐛 23 | 🌐 Dart | 📅 2025-12-14 - 可以通过键盘控制的 Web 和桌面数据表格，由 bosskmk 创建。
+* [PlutoGrid](https://github.com/bosskmk/pluto_grid) ⭐ 739 | 🐛 23 | 🌐 Dart | 📅 2025-12-14 - 可以通过键盘控制的 Web 和桌面数据表格，由 bosskmk 创建。
 * [Scratcher](https://github.com/vintage/scratcher) ⭐ 670 | 🐛 11 | 🌐 Dart | 📅 2023-11-24 - 刮刮卡小部件，临时隐藏用户内容，由 Kamil Rykowski 创建。
 * [Folding Cell](https://github.com/faob-dev/folding_cell) ⭐ 563 | 🐛 4 | 🌐 Dart | 📅 2021-03-13 - 折叠小部件，由 Faob 创建。
 * [Card Settings](https://github.com/codegrue/card_settings) ⭐ 556 | 🐛 26 | 🌐 Dart | 📅 2024-06-27 - 用于构建设置表单的包，由 codegrue 创建。
@@ -228,7 +228,7 @@
 #### 底部表单
 
 * [Modal Bottom Sheet](https://github.com/jamesblasco/modal_bottom_sheet) ⭐ 1,968 | 🐛 160 | 🌐 Dart | 📅 2026-09-11 - 带材料设计，Cupertino iOS 13或自定义外观的模态底部表单，由 Jaime Blasco 提供。
-* [Google Nav Bar](https://github.com/sooxt98/google_nav_bar) ⭐ 790 | 🐛 20 | 🌐 Dart | 📅 2024-11-30 - 一款现代化的 Google 风格导航栏，由 Sooxt98 创建。
+* [Google Nav Bar](https://github.com/sooxt98/google_nav_bar) ⭐ 790 | 🐛 21 | 🌐 Dart | 📅 2024-11-30 - 一款现代化的 Google 风格导航栏，由 Sooxt98 创建。
 * [Rubber Bottom Sheet](https://github.com/mcrovero/rubber) ⭐ 562 | 🐛 21 | 🌐 Dart | 📅 2026-09-13 - 弹性材料设计的底部表单，由 Mattia Crovero 提供。
 
 #### 滑块
@@ -284,11 +284,11 @@
 
 ### 图片
 
-* [缓存网络图片](https://github.com/Baseflow/flutter_cached_network_image) ⭐ 2,598 | 🐛 336 | 🌐 Dart | 📅 2026-12-16 - 显示来自互联网的图片并将它们保存在缓存目录中。
-* [照片查看](https://github.com/bluefireteam/photo_view) ⭐ 1,989 | 🐛 129 | 🌐 Dart | 📅 2026-12-30 - 可缩放的图片查看器，带有加载占位符，由 Renan C. Araújo 制作。
+* [缓存网络图片](https://github.com/Baseflow/flutter_cached_network_image) ⭐ 2,598 | 🐛 335 | 🌐 Dart | 📅 2026-12-16 - 显示来自互联网的图片并将它们保存在缓存目录中。
+* [照片查看](https://github.com/bluefireteam/photo_view) ⭐ 1,989 | 🐛 128 | 🌐 Dart | 📅 2027-01-02 - 可缩放的图片查看器，带有加载占位符，由 Renan C. Araújo 制作。
 * [轮播滑块](https://github.com/serenader2014/flutter_carousel_slider) ⭐ 1,701 | 🐛 200 | 🌐 Dart | 📅 2027-01-01 - 由 serenader 制作的轮播滑块小部件，支持无限滚动和自定义子部件。
-* [SVG](https://github.com/dnfield/flutter_svg) ⭐ 1,683 | 🐛 247 | 🌐 Dart | 📅 2024-11-01 - SVG 解析、渲染和小部件库，由 Dan Field 制作。
-* [Lottie](https://github.com/xvrh/lottie-flutter) ⭐ 1,306 | 🐛 129 | 🌐 Dart | 📅 2027-01-01 - 使用 airbnb 流行的 After Effects 动画库，由 xvrh 制作。
+* [SVG](https://github.com/dnfield/flutter_svg) ⭐ 1,684 | 🐛 248 | 🌐 Dart | 📅 2024-11-01 - SVG 解析、渲染和小部件库，由 Dan Field 制作。
+* [Lottie](https://github.com/xvrh/lottie-flutter) ⭐ 1,306 | 🐛 151 | 🌐 Dart | 📅 2027-01-01 - 使用 airbnb 流行的 After Effects 动画库，由 xvrh 制作。
 * [图片裁剪](https://github.com/hnvn/flutter_image_cropper) ⭐ 1,055 | 🐛 340 | 🌐 Dart | 📅 2026-12-20 - 支持比例、旋转和缩放的图片裁剪，由 HungHD 制作。
 * [裁剪](https://github.com/olutter/crop) ⭐ 258 | 🐛 14 | 🌐 Dart | 📅 2023-09-21 - 在 Android、iOS、Web 和桌面上裁剪任何小部件/图片，由 Mahdi K. Fard 制作。
 * [位图](https://github.com/bluefireteam/bitmap) ⭐ 176 | 🐛 6 | 🌐 Dart | 📅 2026-01-05 - 使用 Dart FFI 进行位图操作（如对比度和曝光），由 Renan C. Araújo 制作。
@@ -307,7 +307,7 @@
 
 ### 图表
 
-* [FL Chart](https://github.com/imaNNeo/fl_chart) ⭐ 7,599 | 🐛 301 | 🌐 Dart | 📅 2026-12-06 - 在 Flutter 中绘制出色的图表，由 Iman Khoshabi 制作。
+* [FL Chart](https://github.com/imaNNeo/fl_chart) ⭐ 7,599 | 🐛 302 | 🌐 Dart | 📅 2026-12-06 - 在 Flutter 中绘制出色的图表，由 Iman Khoshabi 制作。
 * [Graphic](https://github.com/entronad/graphic) ⭐ 1,790 | 🐛 85 | 🌐 Dart | 📅 2026-02-25 - 基于图形语法的数据可视化库，由 LIN Chen 制作。
 * [贝塞尔图表](https://github.com/aeyrium/bezier-chart) ⭐ 451 | 🐛 39 | 🌐 Dart | 📅 2023-01-17 - Flutter 中美观的贝塞尔线图小部件，具有高度交互和可配置性，由 Diego Velasquez 制作。
 * [蜡烛图](https://github.com/trentpiercy/flutter-candlesticks) ⭐ 429 | 🐛 14 | 🌐 Dart | 📅 2022-02-12 - OHLC 和交易量图表，由 Trent Piercy 制作。
@@ -339,8 +339,8 @@
 
 ### 表单
 
-* [Form Builder](https://github.com/flutter-form-builder-ecosystem/flutter_form_builder) ⭐ 1,603 | 🐛 51 | 🌐 Dart | 📅 2026-08-15 - 简化构建表单、验证字段、对变化做出反应和收集最终用户输入的框架，由 Danvick Miller 制作。
-* [Reactive Forms](https://github.com/joanpablo/reactive_forms) ⭐ 505 | 🐛 98 | 🌐 Dart | 📅 2026-12-31 - 基于模型驱动的方法处理表单输入和验证，受到 Angular 的 Reactive Forms 的启发。
+* [Form Builder](https://github.com/flutter-form-builder-ecosystem/flutter_form_builder) ⭐ 1,604 | 🐛 51 | 🌐 Dart | 📅 2026-08-15 - 简化构建表单、验证字段、对变化做出反应和收集最终用户输入的框架，由 Danvick Miller 制作。
+* [Reactive Forms](https://github.com/joanpablo/reactive_forms) ⭐ 505 | 🐛 94 | 🌐 Dart | 📅 2027-01-02 - 基于模型驱动的方法处理表单输入和验证，受到 Angular 的 Reactive Forms 的启发。
 
 ### 分析
 
@@ -348,7 +348,7 @@
 
 ### 国际化
 
-* [attranslate](https://github.com/fkirc/attranslate) ⭐ 353 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-26 - 通过 fkirc 制作的自动化翻译 ARB 或 JSON 文件工具。
+* [attranslate](https://github.com/fkirc/attranslate) ⭐ 352 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-26 - 通过 fkirc 制作的自动化翻译 ARB 或 JSON 文件工具。
 
 ### 样式
 
@@ -364,7 +364,7 @@
 
 #### 视频播放与采集
 
-* [WebRTC](https://github.com/flutter-webrtc/flutter-webrtc) ⭐ 4,502 | 🐛 694 | 🌐 C++ | 📅 2026-12-31 - 实时音视频通信。
+* [WebRTC](https://github.com/flutter-webrtc/flutter-webrtc) ⭐ 4,503 | 🐛 694 | 🌐 C++ | 📅 2026-12-31 - 实时音视频通信。
 * [Chewie](https://github.com/fluttercommunity/chewie) ⭐ 2,066 | 🐛 437 | 🌐 Dart | 📅 2026-11-17 - 提供对视频播放的低级访问，由 Brian Egan 制作。
 * [CamerAwesome](https://github.com/Apparence-io/CamerAwesome) ⭐ 1,224 | 🐛 204 | 🌐 Dart | 📅 2026-12-08 - 社区相机插件改版，由 Apparence.io studio 制作。
 * [Video Trimmer](https://github.com/sbis04/video_trimmer) ⭐ 493 | 🐛 19 | 🌐 Dart | 📅 2026-11-03 - 可视化和修剪视频，由 Souvik Biswas 制作。
@@ -376,7 +376,7 @@
 
 ### 云存储和偏好设置
 
-* [Secure Storage](https://github.com/juliansteenbakker/flutter_secure_storage) ⭐ 1,293 | 🐛 41 | 🌐 C++ | 📅 2026-12-23 - 提供钥匙串和密钥库存储，由 German Saprykin 提供。
+* [Secure Storage](https://github.com/juliansteenbakker/flutter_secure_storage) ⭐ 1,293 | 🐛 43 | 🌐 C++ | 📅 2026-12-23 - 提供钥匙串和密钥库存储，由 German Saprykin 提供。
 * [firebase\_storage](https://pub.dev/packages/firebase_storage) - 用 Firebase 上传、下载和管理文件。
 
 #### 首选项
@@ -386,7 +386,7 @@
 
 ### 广告与应用内购买
 
-* [Admob Flutter](https://github.com/kmcgill88/admob_flutter) ⭐ 430 | 🐛 114 | 🌐 Dart | 📅 2024-08-12 - 使用原生平台视图显示横幅广告的 Admob 插件，由 Youssef Kababe 和 Kevin McGill 制作。
+* [Admob Flutter](https://github.com/kmcgill88/admob_flutter) ⭐ 431 | 🐛 114 | 🌐 Dart | 📅 2024-08-12 - 使用原生平台视图显示横幅广告的 Admob 插件，由 Youssef Kababe 和 Kevin McGill 制作。
 * [Square In-App Payments SDK](https://github.com/square/in-app-payments-flutter-plugin) ⭐ 338 | 🐛 11 | 🌐 Objective-C | 📅 2026-12-16 - 在应用中嵌入卡片输入表单以生成顾客提供的卡片信息或数字钱包的 Nonce，以进行支付，由 Square 制作。
 * [Facebook Audience Network](https://github.com/dreamsoftin/facebook_audience_network) ⭐ 154 | 🐛 78 | 🌐 Swift | 📅 2024-08-09 - 显示横幅广告、插页式广告、流式视频广告、激励视频广告和原生广告的 Facebook Audience Network 广告插件，由 Dreamsoft Innovations 制作。
 * [google\_mobile\_ads](https://pub.dev/packages/google_mobile_ads) - Google 移动广告插件。旧项目中的 `firebase_admob` 已停用。
@@ -418,7 +418,7 @@
 
 ### 机器学习
 
-* [m2cgen](https://github.com/BayesWitnesses/m2cgen) ⭐ 3,002 | 🐛 62 | 🌐 Python | 📅 2024-08-03 - CLI 工具可将 ML 模型转换为本地 Dart 代码，由 BayesWitnesses。
+* [m2cgen](https://github.com/BayesWitnesses/m2cgen) ⭐ 3,001 | 🐛 62 | 🌐 Python | 📅 2024-08-03 - CLI 工具可将 ML 模型转换为本地 Dart 代码，由 BayesWitnesses。
 * [google\_mlkit\_text\_recognition](https://pub.dev/packages/google_mlkit_text_recognition) - 识别图片中的文字，使用前核对平台和语言模型。
 
 ### 视觉识别
@@ -432,13 +432,13 @@
 
 ## 插件
 
-* [Flutter 官方包仓库](https://github.com/flutter/packages/tree/main/packages) ⭐ 5,364 | 🐛 419 | 🌐 Dart | 📅 2026-12-30 - 查看插件源码、示例和平台实现。
+* [Flutter 官方包仓库](https://github.com/flutter/packages/tree/main/packages) ⭐ 5,363 | 🐛 417 | 🌐 Dart | 📅 2026-12-30 - 查看插件源码、示例和平台实现。
 * [pub.dev](https://pub.dev/packages?q=sdk%3Aflutter) - 按 Flutter SDK 筛选包，查看目标平台和版本。
 
 ### 设备
 
 * [Local Notifications](https://github.com/MaikuB/flutter_local_notifications) ⭐ 2,669 | 🐛 134 | 🌐 Dart | 📅 2026-12-15 - 用于显示本地通知的插件，由 Michael Bui 提供。
-* [Permission Handler](https://github.com/baseflow/flutter-permission-handler) ⭐ 2,175 | 🐛 169 | 🌐 Dart | 📅 2026-12-16 - Flutter 权限插件，提供跨平台（iOS，Android）API 来请求和检查权限，由 Baseflow。
+* [Permission Handler](https://github.com/baseflow/flutter-permission-handler) ⭐ 2,175 | 🐛 170 | 🌐 Dart | 📅 2027-01-01 - Flutter 权限插件，提供跨平台（iOS，Android）API 来请求和检查权限，由 Baseflow。
 * [Location](https://github.com/Lyokone/flutterlocation) ⭐ 1,158 | 🐛 6 | 🌐 Dart | 📅 2026-11-12 - 位置服务，提供位置，以及连续位置的回调，由 Lyokone 提供。
 * [VPN](https://github.com/X-dea/Flutter_VPN) ⭐ 373 | 🐛 51 | 🌐 Java | 📅 2025-06-01 - 访问 VPN 服务，由 Jason C.H。
 * [UDID](https://github.com/GigaDroid/flutter_udid) ⭐ 289 | 🐛 1 | 🌐 C++ | 📅 2026-11-09 - Leon Kukuk 的设备标识插件，使用前核对平台限制。
@@ -461,9 +461,9 @@
 ### 蓝牙 / NFC / 信号灯
 
 * [Blue](https://github.com/pauldemarco/flutter_blue) ⭐ 2,424 | 🐛 669 | 🌐 Dart | 📅 2024-08-05 - FlutterBlue 是 Flutter 的蓝牙插件，由 Paul DeMarco 提供。
-* [Reactive Ble](https://github.com/PhilipsHue/flutter_reactive_ble) ⭐ 745 | 🐛 167 | 🌐 Dart | 📅 2026-11-11 - 处理多个设备的 BLE 操作，由 Philips Hue。
+* [Reactive Ble](https://github.com/PhilipsHue/flutter_reactive_ble) ⭐ 746 | 🐛 167 | 🌐 Dart | 📅 2026-11-11 - 处理多个设备的 BLE 操作，由 Philips Hue。
 * [NFC Reader](https://github.com/dotintent/flutter-nfc-reader) ⭐ 447 | 🐛 29 | 🌐 Kotlin | 📅 2026-03-18 - NFC 读取器，由 Matteo Crippa。
-* [NFC Manager](https://github.com/okadan/flutter-nfc-manager) ⭐ 254 | 🐛 141 | 🌐 Dart | 📅 2026-11-15 - 适用于 iOS 和 Android 的通用 NFC 插件，由 Naoki Okada。
+* [NFC Manager](https://github.com/okadan/flutter-nfc-manager) ⭐ 255 | 🐛 141 | 🌐 Dart | 📅 2026-11-15 - 适用于 iOS 和 Android 的通用 NFC 插件，由 Naoki Okada。
 * [Beacon broadcast](https://github.com/pszklarska/beacon_broadcast) ⭐ 85 | 🐛 11 | 🌐 Dart | 📅 2022-06-04 - 将手机变成信标的库，由 Paulina Szklarska。
 
 ### 本地数据库
@@ -546,7 +546,7 @@
 
 [用 Bonfire 做一个有碰撞和交互的场景](docs/topics.md#游戏与跨端源码)。
 
-* [Flame](https://github.com/flame-engine/flame) ⭐ 10,853 | 🐛 80 | 🌐 Dart | 📅 2026-12-30 - 极简主义的游戏引擎，由 Luan Nico 提供。
+* [Flame](https://github.com/flame-engine/flame) ⭐ 10,855 | 🐛 79 | 🌐 Dart | 📅 2027-01-02 - 极简主义的游戏引擎，由 Luan Nico 提供。
 * [SpriteWidget](https://github.com/spritewidget/spritewidget) ⭐ 1,236 | 🐛 15 | 🌐 Dart | 📅 2022-07-23 - 用于构建复杂，高性能动画和2D 游戏的工具包，由 Viktor Lidholt 提供。
 
 ### 开源游戏
@@ -571,7 +571,7 @@
 
 ### 动画与交互
 
-* [AppFlowy](https://github.com/AppFlowy-IO/appflowy) ⭐ 81,156 | 🐛 823 | 🌐 Dart | 📅 2026-12-23 - 开源的 Notion 替代方案。你对数据和自定义有绝对控制。使用 Flutter 和 Rust 构建，由 AppFlowy 团队 开发。
+* [AppFlowy](https://github.com/AppFlowy-IO/appflowy) ⭐ 81,182 | 🐛 824 | 🌐 Dart | 📅 2026-12-23 - 开源的 Notion 替代方案。你对数据和自定义有绝对控制。使用 Flutter 和 Rust 构建，由 AppFlowy 团队 开发。
 * [History Of Everything](https://github.com/2d-inc/HistoryOfEverything) ⭐ 6,571 | 🐛 56 | 🌐 Dart | 📅 2021-09-22 - 人类历史的动画垂直时间线，由 2D, Inc 开发。
 
 ### 应用示例
@@ -580,9 +580,9 @@
 
 读老项目时，可以先用[离线工具检查依赖](docs/migration.md#在真实项目里试一次)，再决定是否投入时间配置环境。
 
-* [GitJournal](https://github.com/GitJournal/GitJournal) ⭐ 4,265 | 🐛 135 | 🌐 Dart | 📅 2026-05-26 - 在 Git Repo 中记录数据，由 Vishesh Handa 提供。
+* [GitJournal](https://github.com/GitJournal/GitJournal) ⭐ 4,264 | 🐛 135 | 🌐 Dart | 📅 2026-05-26 - 在 Git Repo 中记录数据，由 Vishesh Handa 提供。
 * [Fwitter](https://github.com/TheAlphamerc/flutter_twitter_clone) ⭐ 4,235 | 🐛 36 | 🌐 Dart | 📅 2024-07-31 - 使用 Firebase 解决方案的完整 Twitter 克隆，由 Sonu Sharma 提供。
-* [AuthPass](https://github.com/authpass/authpass) ⭐ 2,823 | 🐛 178 | 🌐 Dart | 📅 2027-01-01 - 与手机和台式机兼容的 Keepass 密码管理器，由 hpoul 提供。
+* [AuthPass](https://github.com/authpass/authpass) ⭐ 2,824 | 🐛 179 | 🌐 Dart | 📅 2027-01-02 - 与手机和台式机兼容的 Keepass 密码管理器，由 hpoul 提供。
 * [Pokedex](https://github.com/hungps/flutter_pokedex) ⭐ 2,525 | 🐛 0 | 🌐 Dart | 📅 2026-04-03 - Pokedex 应用程序具有精美的用户界面和流畅的动画，由 Hung Pham 提供。
 * [Harpy](https://github.com/robertodoering/harpy) ⭐ 2,067 | 🐛 3 | 🌐 Dart | 📅 2024-08-01 - 由 Roberto Doering 开发的功能丰富的 Twitter 客户端。
 * [Music Player](https://github.com/iampawan/Flutter-Music-Player) ⭐ 1,787 | 🐛 32 | 🌐 Dart | 📅 2024-01-15 - 全功能音乐播放器 App，由 Pawan Kumar 提供。
@@ -602,7 +602,7 @@
 
 ## 实用工具
 
-* [FVM](https://github.com/btwld/fvm) ⭐ 5,549 | 🐛 27 | 🌐 Dart | 📅 2026-12-26 - 为不同项目选择和管理 Flutter SDK 版本。
+* [FVM](https://github.com/btwld/fvm) ⭐ 5,548 | 🐛 27 | 🌐 Dart | 📅 2026-12-26 - 为不同项目选择和管理 Flutter SDK 版本。
 * [Very Good Cli](https://github.com/VeryGoodOpenSource/very_good_cli) ⭐ 2,439 | 🐛 23 | 🌐 Dart | 📅 2026-12-30 - Dart 的非常好的命令行界面工具，由 Very Good Ventures 创建。
 * [Launcher Icons](https://github.com/fluttercommunity/flutter_launcher_icons) ⭐ 2,121 | 🐛 151 | 🌐 Dart | 📅 2025-06-10 - 由 Mark O'Sullivan 和 Franz Silva 轻松生成应用程序的启动器图标。
 * [Flutter Sidekick](https://github.com/leoafarias/sidekick) ⭐ 1,688 | 🐛 24 | 🌐 Dart | 📅 2026-11-06 - 简单的应用程序，使 Flutter 开发更加愉快，由 Leo Farias 创建。
@@ -632,8 +632,8 @@
 ### 桌面应用
 
 * [Golang Desktop Embedder](https://github.com/go-flutter-desktop/go-flutter) ⭐ 5,928 | 🐛 66 | 🌐 Go | 📅 2027-01-01 - Golang 桌面应用的 Flutter 嵌入器，由 Pierre Champion 开发。
-* [Fluent UI](https://github.com/bdlukaa/fluent_ui) ⭐ 3,499 | 🐛 29 | 🌐 Dart | 📅 2026-12-31 - Microsoft 的 Fluent Design System 在 Flutter 中的实现，由 Bruno D'Luka 开发。
-* [MacOS UI](https://github.com/macosui/macos_ui) ⭐ 2,143 | 🐛 71 | 🌐 Dart | 📅 2026-12-30 - 实现当前 MacOS 设计语言的小部件和主题，由 Groovin Chip 开发。
+* [Fluent UI](https://github.com/bdlukaa/fluent_ui) ⭐ 3,498 | 🐛 29 | 🌐 Dart | 📅 2026-12-31 - Microsoft 的 Fluent Design System 在 Flutter 中的实现，由 Bruno D'Luka 开发。
+* [MacOS UI](https://github.com/macosui/macos_ui) ⭐ 2,143 | 🐛 71 | 🌐 Dart | 📅 2027-01-01 - 实现当前 MacOS 设计语言的小部件和主题，由 Groovin Chip 开发。
 * [Rust Desktop Embedder](https://github.com/flutter-rs/flutter-rs) ⭐ 2,111 | 🐛 44 | 🌐 Rust | 📅 2023-06-14 - Rust 桌面应用的 Flutter 嵌入器，由 juju 开发。
 * [Raspberry Pi Embedder](https://github.com/ardera/flutter-pi) ⭐ 2,015 | 🐛 140 | 🌐 C | 📅 2027-01-01 - 适用于树莓派的轻量级嵌入器，由 Hannes Winkler 开发。
 * [Awesome Flutter Desktop](https://github.com/leanflutter/awesome-flutter-desktop) ⭐ 1,710 | 🐛 2 | 📅 2025-03-30 - 与 Flutter 桌面相关的精选资源列表，由 LeanFlutter 维护。
@@ -691,7 +691,7 @@
 
 ## 致谢
 
-中文清单由 [CrazyCodeBoy](https://github.com/crazycodeboy) 维护。感谢 [Solido/awesome-flutter](https://github.com/Solido/awesome-flutter) ⭐ 62,416 | 🐛 65 | 🌐 Dart | 📅 2026-09-03 提供原版横幅和早期目录，感谢 [BlueAquilae](https://twitter.com/BlueAquilae/status/1049315328835182592)、[Reply](docs/history.md#教程与完整应用) 和 [2Dimensions](https://github.com/2d-inc/HistoryOfEverything) ⭐ 6,571 | 🐛 56 | 🌐 Dart | 📅 2021-09-22 的交互演示，以及所有为中文清单[贡献内容的开发者](https://github.com/crazycodeboy/awesome-flutter-cn/graphs/contributors)。
+中文清单由 [CrazyCodeBoy](https://github.com/crazycodeboy) 维护。感谢 [Solido/awesome-flutter](https://github.com/Solido/awesome-flutter) ⭐ 62,436 | 🐛 65 | 🌐 Dart | 📅 2026-09-03 提供原版横幅和早期目录，感谢 [BlueAquilae](https://twitter.com/BlueAquilae/status/1049315328835182592)、[Reply](docs/history.md#教程与完整应用) 和 [2Dimensions](https://github.com/2d-inc/HistoryOfEverything) ⭐ 6,571 | 🐛 56 | 🌐 Dart | 📅 2021-09-22 的交互演示，以及所有为中文清单[贡献内容的开发者](https://github.com/crazycodeboy/awesome-flutter-cn/graphs/contributors)。
 
 [<img alt="Say Thanks" src="docs/assets/say-thanks.svg">](https://github.com/crazycodeboy/awesome-flutter-cn/graphs/contributors)
 
@@ -701,4 +701,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
